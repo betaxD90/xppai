@@ -25,6 +25,10 @@ When a user requests a stage, create only that document with `xppai-ax2012 proje
 
 ## Documentation tags
 
+First follow core's opt-in question at the first code request: "O código deve ser documentado com tags?" If yes, ask for format and required values; if no, do not add documentation tags. Reuse the answer throughout the work. The convention below is an available built-in template, not automatic consent. Apply it only when the user chooses it; a user-specified format takes precedence. The CLI tag helpers support their built-in syntax only: do not claim they validate arbitrary user formats.
+
+## Optional built-in tag convention
+
 For a new tag pair, use the configured company tag, project name, developer name, and the current local date:
 
 ```xpp
@@ -41,7 +45,7 @@ The marker syntax, attribute order, and single spaces shown above are canonical.
 - An existing object receives a pair around exactly the changed source range.
 - If that range already has tags for this project, preserve the existing markers and their original date.
 - Do not remove or rewrite tags from another developer.
-- Retain obsolete code as commented source inside a new tag pair; do not delete it.
+- When the user selected this built-in tag convention and preserving obsolete nonlocalized code is required, retain it as commented source inside the agreed tag pair. Do not comment out localized code without the separate confirmation required by core.
 
 Read the source range before editing. If tag pairs overlap, attributes mismatch, the range is unclear, or more than one workspace applies, stop and ask for clarification. Do not resolve ambiguity by moving, reformatting, or deleting source.
 

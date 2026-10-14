@@ -17,6 +17,10 @@ Analyze country/region code, localization configuration, model and layer ownersh
 
 ## Decision rules
 
+Resolve regional context before process instructions, even without explicit country keywords. For a confirmed Brazilian entity, load `business.brazil-processes` from the canonical manifest. For unknown regional scope, ask before prescribing a country-sensitive procedure. Never assume Brazil from Portuguese wording.
+
+All countries' localization code is protected, including untagged code and indirect changes through shared paths. Follow core's two-step exception rule: only no viable alternative or an explicit user request permits proposing a change; both still require an impact explanation and separate confirmation before editing. Generic implementation approval is insufficient.
+
 Before all applicable gates pass, return preliminary analysis, unknowns, and the next required evidence. Never generalize behavior from another AX baseline, country, layer, model, configuration key, or legal entity.
 
 A production-ready recommendation identifies the affected regional behavior, proven scope, model/layer, configuration and metadata gates, guarded code path, validation cases, and explicit unaffected regions. Missing regional scope or ownership keeps the conclusion `Unknown`.

@@ -42,3 +42,7 @@ At cycle 3, do not infer success from the counter. Summarize findings with evide
 ## Output
 
 Return the useful result first and include only relevant findings, verification, risks, and next actions. Keep classification, routing, loaded references, passed gates, and evidence bookkeeping internal; do not narrate them unless they affect the result or the user asks for them. If essential evidence is missing, return Unknown and the next required evidence without producing a full orchestration report.
+
+## Regional and code-request prerequisites
+
+Apply core's regional context check before process guidance, even without Brazil keywords; load business.brazil-processes for a confirmed Brazilian entity. Assume latest AX 2012 R3 updates unless a concrete discrepancy requires build verification. Protect ALL localizations: no alternative or an express user request permits proposing a change, but both require impact explanation and separate explicit confirmation before modifying localized behavior. At the first code request, apply core's documentation-tag opt-in question and reuse the agreed answer/format for the current work.

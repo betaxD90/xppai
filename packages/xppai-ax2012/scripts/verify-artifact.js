@@ -49,6 +49,7 @@ function verifyFileContract(packageRoot, files) {
     assert(paths.has(`package/assets/skills/${name}/SKILL.md`), `missing skill: ${name}`);
   }
   assert(paths.has('package/assets/skills/xppai-ax2012-papai/AGENT.md'), 'missing Papai AGENT.md');
+  assert(paths.has('package/assets/references/business/brazil-source-index.md'), 'missing Brazil source index');
   for (const ref of loadReferenceManifest(packageRoot).references) {
     assert(paths.has(`package/assets/references/${ref.path}`), `missing reference: ${ref.id}`);
   }
@@ -78,6 +79,10 @@ function verifyInstalledArtifact(packageRoot = PACKAGE_ROOT) {
     const env = { ...process.env, HOME: targetHome, USERPROFILE: targetHome, LOCALAPPDATA: path.join(root, 'local-app-data') };
     run(process.execPath, [cli, 'install', '--target', 'codex'], project, env);
     assert(fs.existsSync(path.join(targetHome, '.codex', 'skills', 'xppai-ax2012-core', 'SKILL.md')));
+    const brazilRoot = path.join(targetHome, '.codex', 'skills', 'xppai-ax2012-references', 'business');
+    for (const name of ['brazil-processes.md', 'brazil-source-index.md']) {
+      assert(fs.existsSync(path.join(brazilRoot, name)), `missing installed Brazil reference: ${name}`);
+    }
   } finally {
     fs.rmSync(root, { recursive: true, force: true });
   }

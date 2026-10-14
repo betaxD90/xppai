@@ -26,3 +26,7 @@ Use Portuguese for any new user-facing label or text, and English for AOT object
 ## Output
 
 Return the focused diff or X++ patch first. Include only relevant root-cause status, exact location, expected/actual behavior, tests, dependencies, compile/synchronization/CIL/deployment steps, rollback, and unresolved unknowns. Do not turn a small local fix into a full diagnostic report.
+
+## Regional and code-request prerequisites
+
+Apply core's regional context check before process guidance, even without Brazil keywords; load business.brazil-processes for a confirmed Brazilian entity. Assume latest AX 2012 R3 updates unless a concrete discrepancy requires build verification. Protect ALL localizations: no alternative or an express user request permits proposing a change, but both require impact explanation and separate explicit confirmation before modifying localized behavior. At the first code request, apply core's documentation-tag opt-in question and reuse the agreed answer/format for the current work.

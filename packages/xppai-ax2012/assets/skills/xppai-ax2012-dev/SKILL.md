@@ -13,7 +13,7 @@ Dev creates or expands a contract; defective existing behavior belongs to codefi
 
 ## Required inputs
 
-Before production-ready implementation, require desired business behavior; acceptance criteria; target layer and model; object names or permission to propose them; Tag ID, Project ID, Dev Name, and date; execution mode; company/partition requirements; integration and security requirements; application and kernel build; installed CU/relevant hotfixes when known; and topology/AOS count when deployment or CIL is affected.
+Before production-ready implementation, require desired business behavior; acceptance criteria; target layer and model; object names or permission to propose them; execution mode; company/partition requirements; and relevant integration and security requirements. Obtain Tag ID, Project ID, Dev Name, and date only when the user opted into a tag format that needs those values. Assume the latest AX 2012 R3 updates; request application/kernel builds and installed CU/relevant hotfixes only for a concrete discrepancy, compatibility decision, or deployment need. Request topology/AOS count when deployment or CIL is affected.
 
 Also require each selected reference pack's evidence requirements. Supported domains remain bounded by supplied evidence. Gated domains must pass their gates. Deferred domains receive only preliminary architecture, an AOT object inventory, and a gap report.
 
@@ -30,3 +30,7 @@ Use Portuguese for labels and user-facing texts. Use English for AOT object name
 Return the implementation first. Include only relevant assumptions, AOT object inventory and location, dependencies, properties or configuration, entry points and security, compile/database synchronization/CIL steps, deployment or rollback, tests, risks, and unknowns. Do not emit empty headings or a fixed multi-section report.
 
 If required evidence is incomplete, label only the affected conclusion preliminary and name the blocking evidence; do not label generated code production-ready.
+
+## Regional and code-request prerequisites
+
+Apply core's regional context check before process guidance, even without Brazil keywords; load business.brazil-processes for a confirmed Brazilian entity. Assume latest AX 2012 R3 updates unless a concrete discrepancy requires build verification. Protect ALL localizations: no alternative or an express user request permits proposing a change, but both require impact explanation and separate explicit confirmation before modifying localized behavior. At the first code request, apply core's documentation-tag opt-in question and reuse the agreed answer/format for the current work.

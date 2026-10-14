@@ -1,0 +1,8 @@
+
+> xppai-ax2012@0.2.0 verify:ax2009
+> node scripts/verify-ax2009-baseline.js
+
+AX 2009 baseline verification failed: Expected values to be strictly equal:
+
+27684 !== 27569
+

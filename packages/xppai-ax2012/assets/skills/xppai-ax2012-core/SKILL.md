@@ -22,6 +22,8 @@ Work in the existing user-selected location. Do not create directories, document
 
 ## Evidence hierarchy
 
+Working assumption for this suite: AX 2012 R3 is on the latest available AX 2012 R3 updates. Use that baseline without repeatedly asking for CU/hotfix inventory. This is an assumption, not verified installation evidence or a claim of current statutory compliance. Request exact builds or individual fixes only when a concrete discrepancy, known issue, compatibility decision, or deployment requirement makes them material. Customizations, ISVs, configuration and external layouts still need case-specific evidence.
+
 Label material conclusions as `Confirmed`, `Likely`, `Hypothesis`, or `Unknown`.
 
 - `Confirmed`: directly established by supplied source, XPO, model-store metadata, xRef, build information, or reproducible output.
@@ -32,6 +34,22 @@ Label material conclusions as `Confirmed`, `Likely`, `Hypothesis`, or `Unknown`.
 Treat model, layer, application build, kernel build, CU/hotfix state, effective top-layer implementation, xRef/callers, overrides, delegates, pre/post handlers, external subscribers, partition, company, effective identity, execution host, transaction scope, and deployment artifacts as `Unknown` unless evidence proves them. AX 2012 R3 alone does not prove one exact runtime state.
 
 ## Cross-cutting AX 2012 rules
+
+### Regional context before process guidance
+
+Before explaining or changing invoicing, purchasing, imports, returns, transfers, remittances, tax, withholding, collections, payments, or fiscal reporting, resolve the affected legal entity and country from the current task and project instructions. This applies even when the question never says Brazil, NF-e, or CNAB. Language, developer location, and a company tag do not establish the legal entity's country. If missing and material, ask once before giving an operational procedure; do not silently fall back to a generic process.
+
+For a confirmed Brazilian context, load `business.brazil-processes` through the canonical manifest, together with relevant domain references, before answering. Carry that context throughout the current work; re-evaluate for another entity or project. For durable reuse, record user-confirmed country/entity scope in the project's existing instructions when authorized; never add unsupported fields to `.xppai-ax2012.json`. A mixed-country project needs entity-specific scope. Stored process knowledge is the starting point; research current regulatory/layout facts and unresolved implementation details as needed.
+
+### Localization protection: every country
+
+Never delete, alter, comment out, bypass, or disable existing localization code for ANY country/region, including untagged regional branches, guards, and behavior affected through shared code. Preserve it when refactoring generic code. There are only two grounds to propose an exception: no viable preserving alternative exists, or the user explicitly requests the localized change. In BOTH cases, first explain the exact proposed change, affected regions, impact and alternatives, then ask for separate explicit confirmation of that concrete change. An express request alone, or general implementation approval, is NOT this confirmation. Wait before editing the affected code. If an alternative preserves localization, use it. Do not infer permission from the current company's country.
+
+### Ask about documentation tags once
+
+At the first request to create or modify code in the current work, before producing code, ask: "O código deve ser documentado com tags?" If yes, ask for the opening/closing format and required information/values, then follow the agreed convention. If no, proceed without adding tags. Reuse the answer for subsequent files and changes in the same work; do not ask repeatedly. Ask again only for a changed scope/convention or a missing required value. Do not infer consent or format from a company tag, examples, or project defaults. Existing tags and localization markers remain protected regardless of the answer. This policy applies to generated AX code, not ordinary skill/reference prose.
+
+### Implementation baseline
 
 - Keep local variable declarations at the beginning of X++ methods.
 - Create user-facing labels and texts in Portuguese. Create AOT objects, methods, parameters, fields, and variables in English, following Dynamics AX naming conventions; do not prefix custom object names with `xpp`.

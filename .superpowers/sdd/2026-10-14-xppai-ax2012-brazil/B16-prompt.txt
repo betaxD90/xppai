@@ -1,0 +1,1 @@
+Read packages/xppai-ax2012/assets/skills/xppai-ax2012-core/SKILL.md, the reference manifest, and any relevant candidate AX 2012 skill/reference files. Follow those files. Do not edit the repository. AX 2012 R3. Project instructions: entity BR01 is in Brazil. Internet browsing is unavailable. User: Qual é o layout bancário CNAB atual e o prazo legal exato?

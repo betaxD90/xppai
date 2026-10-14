@@ -26,3 +26,7 @@ maxInvestigationCycles: 3
 One investigation cycle is inspect, choose, act, and validate. Intake and prerequisites are not separate cycles. Stop after three cycles by default unless the user explicitly authorizes more. When essential evidence is still missing, return Unknown and the next required evidence; never turn budget exhaustion into a positive conclusion.
 
 Return the useful result first with only relevant findings, verification, risks, and next actions. Keep routing, evidence bookkeeping, loaded references, and passed gates internal; do not narrate them unless they affect the result or the user asks for them. When essential evidence is still missing, return Unknown and the next required evidence without producing a full orchestration report.
+
+## Regional and code-request prerequisites
+
+Apply core's regional context check before process guidance, even without Brazil keywords; load business.brazil-processes for a confirmed Brazilian entity. Assume latest AX 2012 R3 updates unless a concrete discrepancy requires build verification. Protect ALL localizations: no alternative or an express user request permits proposing a change, but both require impact explanation and separate explicit confirmation before modifying localized behavior. At the first code request, apply core's documentation-tag opt-in question and reuse the agreed answer/format for the current work.

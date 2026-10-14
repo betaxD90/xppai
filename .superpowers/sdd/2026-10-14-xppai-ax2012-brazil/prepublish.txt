@@ -1,0 +1,180 @@
+
+> xppai-ax2012@0.2.0 prepublishOnly
+> npm test && npm run verify:artifact && npm run verify:side-by-side && npm run verify:technical-review && npm run verify:ax2009
+
+
+> xppai-ax2012@0.2.0 test
+> node --test "test/**/*.test.js"
+
+✔ cache precedence ignores AX 2009 settings (11.2619ms)
+✔ session authorization is always inside the resolved cache directory (0.3774ms)
+✔ foreign cache identity is rejected without mutation (6.0189ms)
+✔ older and newer cache schemas have distinct non-mutating diagnostics (31.6776ms)
+✔ identity writes are atomic and include the package producer (18.7573ms)
+✔ session authorization uses the same validated identity envelope (9.5631ms)
+✔ appendRevision preserves history and setActiveRevision moves only the active pointer (150.2622ms)
+✔ appendRevision is idempotent for the same normalized source and original byte hash (90.2786ms)
+✔ appendRevision backfills exact bytes for a compatible schema-v1 revision without bytePath (103.806ms)
+✔ legacy-byte migration rejects an invalid extract before creating bytes (62.5682ms)
+✔ legacy-byte migration rolls back extract and bytes when the index commit fails (123.5831ms)
+✔ readRevision rejects extract path ../outside.json that escapes the selected cache (30.7584ms)
+✔ readRevision rejects extract path ..\outside.json that escapes the selected cache (59.7609ms)
+✔ concurrent appendRevision calls retain every committed source (2624.2187ms)
+✔ readRevision rejects an extracts symlink or junction that leaves the cache (79.1679ms)
+✔ appendRevision rejects a bytes symlink or junction that leaves the cache (38.5536ms)
+✔ a partial lock acquisition failure does not strand the cache lock (103.4639ms)
+✔ compareRevisions reports added, modified, and removed objects and rejects source mismatch (321.1582ms)
+✔ revision bytes are append-only, idempotent, and validated on read (469.8261ms)
+✔ CLI reports only the AX 2012 package identity (217.2506ms)
+✔ CLI help exposes the complete first-release command surface (149.921ms)
+✔ path resolves only the sibling canonical asset tree (158.7082ms)
+✔ parseArgs preserves command positionals and normalizes short flags (4.2809ms)
+✔ project init creates a named root only with explicit create-root (149.0625ms)
+✔ project init rejects a missing metadata flag without creating a root (143.2726ms)
+✔ project init rejects marker-breaking metadata without creating a root (215.113ms)
+✔ project document creates one requested stage from an existing configuration (702.7996ms)
+✔ project document rejects an unknown stage without creating a file (1267.1205ms)
+✔ AX 2012 is an independent sibling package (16.1312ms)
+✔ AX 2012 exports only its versioned product identity and skill namespace (1.657ms)
+✖ approved AX 2009 baseline is unchanged (10034.939ms)
+✔ createManifest records the complete package ownership contract (2.3971ms)
+✔ validateOwnedPath accepts only relative AX 2012 namespace entries (0.9161ms)
+✔ createManifest rejects entries outside resolved destinations or without mode evidence (0.3141ms)
+✔ manifest failure restores the exact previous multi-destination tree (170.8424ms)
+✔ upgrade retires only recorded AX 2012 entries in copy and symlink modes (291.3657ms)
+✔ an unowned collision is rejected without treating the namespace prefix as authorization (26.1506ms)
+✔ upgrade refuses to overwrite an owned entry changed after the previous install (108.9854ms)
+✔ AX 2012 tarball contains only sibling-owned package files (7614.3157ms)
+✔ installed tarball passes its CLI and target smoke tests (7934.0397ms)
+✔ README documents independent install and side-by-side safety (5.7697ms)
+✔ CLI documentation covers every public command, important flag, and exit behavior (1.2773ms)
+✔ skills documentation lists all public skills and manifest references (13.6777ms)
+✔ cache, target, and release docs preserve their safety contracts (3.1165ms)
+✔ help skill and command expose the public catalog (3.737ms)
+✔ publication scripts are sibling-local and preserve the root package (5.5373ms)
+✔ publication checklist documents the independent release gate (1.6403ms)
+✔ AX 2012 workflow exposes push and pull_request triggers outside permissions (2.836ms)
+✔ AX 2009 and AX 2012 target installs preserve each other (9893.8137ms)
+✔ initializeProject creates only the requested root and minimal configuration (9.1538ms)
+✔ initializeProject rejects an existing configuration without overwriting it (6.0321ms)
+✔ validateProjectConfig rejects blank project metadata (1.5785ms)
+✔ validateProjectConfig rejects values that would break a documentation marker (0.6053ms)
+✔ initializeProject rejects a file root without creating configuration (3.4951ms)
+✔ findProjectConfig locates the nearest workspace configuration (8.6785ms)
+✔ findProjectConfig returns null when no parent is a workspace (4.6407ms)
+✔ findProjectConfig rejects nested workspace roots instead of silently selecting one (11.1815ms)
+✔ ensureStageDocument creates only the requested action plan (21.0442ms)
+✔ ensureStageDocument preserves an existing document (4.724ms)
+✔ ensureStageDocument rejects an unsupported stage without writing files (3.0905ms)
+✔ each supported stage has short required headings (13.9397ms)
+✔ renderTagPair renders same-level markers with a local calendar date (9.6318ms)
+✔ classifyTaggedRange recognizes existing workspace tags without changing their date (2.497ms)
+✔ classifyTaggedRange distinguishes a valid marker from another developer (0.8857ms)
+✔ classifyTaggedRange stops on mismatched or overlapping markers (1.911ms)
+✔ classifyTaggedRange reports untagged source (0.2792ms)
+✔ classifyTaggedRange stops on noncanonical marker spacing (0.488ms)
+✔ business references separate supported, gated, and deferred domains (14.7936ms)
+✔ financial, ledger, and inventory references preserve framework ownership (35.3254ms)
+✔ gated and deferred references state their safe stopping behavior (16.5872ms)
+✔ the manifest contains thirteen unique reference packs including Brazil (3.5457ms)
+✔ core fixes the product baseline, evidence labels, and reference loading boundary (2.5024ms)
+✔ intake accepts each evidence form and parses XPO at most once (4.4869ms)
+✔ AX 2012 assets contain no unversioned AX 2009 skill dependency or mirror tree (12.9328ms)
+✔ the package reference manifest is a valid AX 2012 R3 routing contract (4.7712ms)
+✔ manifest rejects missing references without substituting an AX 2009 fallback (7.4874ms)
+✔ manifest rejects a foreign reference baseline (1.9186ms)
+✔ manifest rejects reference paths that escape the canonical asset tree (0.4378ms)
+✔ Papai exposes every accepted action and stops after three cycles (1.9729ms)
+✔ Papai maps accepted actions directly and gates production-ready guidance (1.5993ms)
+✔ Papai asks only when missing context blocks the next safe action (1.1195ms)
+✔ the colocated Papai agent mirrors the routing and stopping contract (0.5011ms)
+✔ Papai keeps orchestration internal and returns the useful result first (1.6825ms)
+✔ foundational skill contracts validate as one canonical AX 2012 tree (10.2807ms)
+✔ platform references define AX 2012 evidence gates (15.4947ms)
+✔ model-store, language, and SysOperation references cover their production boundaries (15.3076ms)
+✔ X++ guidance does not introduce cross-company code without an explicit request (3.9746ms)
+✔ AIF, security, and data-framework references define safe operational gates (5.2997ms)
+✔ project workspace skill provides the AX 2012 conversational contract (2.8122ms)
+✔ project workspace command routes to the installed skill (2.2533ms)
+✔ specialists are direct, distinct, and baseline scoped (38.2856ms)
+✔ codefix restores existing behavior while dev creates or expands behavior (6.8402ms)
+✔ codefix permits a bounded patch without demanding nonblocking production metadata (0.8057ms)
+✔ specialists expose intent-specific evidence and output contracts (63.0669ms)
+✔ public skills default to lean execution without weakening evidence gates (161.3198ms)
+✔ generated X++ stays in the current company unless cross-company behavior is explicitly requested (4.2538ms)
+✔ command wrappers launch the matching specialist or Papai with bounded inputs (227.3926ms)
+✔ all implemented public skills satisfy the canonical tree contract (152.5568ms)
+✔ target adapters expose exact install and export layouts (4.2213ms)
+✔ unknown targets are rejected without terminating the process (0.7774ms)
+✔ Claude and generic exports keep skills, commands, and manifests below --out (316.4232ms)
+✔ Copilot export cannot escape its requested output directory (71.8572ms)
+✔ install and export commands use adapters while generic remains export-only (147.3091ms)
+✔ real installs and exports own the canonical reference bundle in copy and symlink modes (13451.5452ms)
+✔ automated technical review blocks forbidden constructs and unsupported certainty (1046.2616ms)
+✔ technical review distinguishes prohibitions from positive incompatible guidance (7.0377ms)
+✔ technical review distinguishes restricted from unqualified production-ready claims (0.8775ms)
+✔ technical review defines every manual first-release acceptance flow (4.2447ms)
+✔ human review validation blocks an incomplete synthetic record (4.2979ms)
+✔ a completed human record clears the gate only when the reviewer approves (4.714ms)
+✔ decodeSource accepts UTF-8 with and without BOM and preserves byte offsets (2.5513ms)
+✔ decodeSource accepts UTF-16LE BOM and maps characters to original bytes (1.2552ms)
+✔ decodeSource rejects unsupported binary evidence with a corrective diagnostic (1.5425ms)
+✔ export-modified writes explicit added and modified files plus removal and comparison manifests (1403.6612ms)
+✔ export-modified refuses implicit revision selection and leaves output untouched (1104.5775ms)
+✔ file and stdin intake share one byte parser path and preserve stdin bytes (614.8111ms)
+✔ strong baseline conflicts stop before any cache mutation (4.6835ms)
+✔ load reports a corrected-path or paste hint for a missing file (517.5527ms)
+✔ stdin preservation does not mutate a cache with foreign identity (14.0968ms)
+✔ exact revision bytes survive file overwrite and removal for file and stdin intake (823.7415ms)
+✔ nested SOURCE remains inside its owning object and records structural uncertainty (13.8541ms)
+✔ service and security objects use canonical registry types (152.8807ms)
+✔ an unknown top-level token is preserved as indeterminate (87.7993ms)
+✔ registered-looking payload inside an unknown object is not promoted (0.5729ms)
+✔ a provably missing required closer makes the object and file incomplete (22.7804ms)
+✔ baseline evidence stays split and strong foreign signals become conflicts (12.7575ms)
+✔ unrecognized text is preserved as one indeterminate whole-input fragment (0.8497ms)
+✔ indented tokens remain indeterminate instead of becoming top-level objects (2.9317ms)
+✔ unclassified bytes around recognized objects are preserved as fragments (9.9178ms)
+✔ recognized objects expose the approved rawHeader field (23.295ms)
+✔ empty input remains explicit indeterminate evidence (0.6508ms)
+✔ snapshot authorizes bounded list, read, and grep queries for active or explicit revisions (2774.1956ms)
+✔ query authorization expires when the append-only index changes (813.4289ms)
+✔ registry v1 declares immutable AX 2012 structural boundaries for every supported type (8.6972ms)
+✔ unknown tokens are not silently coerced to known object types (4.4583ms)
+✔ encodeImportableXpo emits the AX 2012 UTF-8 BOM and CRLF wire format (13.125ms)
+✔ encodeImportableXpo normalizes mixed line endings without duplicating BOMs (6.1086ms)
+ℹ tests 137
+ℹ suites 0
+ℹ pass 136
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15752.2523
+
+✖ failing tests:
+
+test at test\isolation\package-boundary.test.js:76:1
+✖ approved AX 2009 baseline is unchanged (10034.939ms)
+  AssertionError [ERR_ASSERTION]: AX 2009 baseline verification failed: Expected values to be strictly equal:
+  
+  27684 !== 27569
+  
+  
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (C:\xppAI\xppaiTEMP\xppai\packages\xppai-ax2012\test\isolation\package-boundary.test.js:83:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

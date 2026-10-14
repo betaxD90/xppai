@@ -30,3 +30,7 @@ Require the current object graph, desired business contract, model/layer, releva
 ## Output
 
 Return the recommendation first. Include only relevant boundaries, tradeoffs, dependencies, AOT/model-store impact, runtime or deployment implications, validation, risks, and unknowns. Omit unaffected review dimensions and internal evidence bookkeeping.
+
+## Regional and code-request prerequisites
+
+Apply core's regional context check before process guidance, even without Brazil keywords; load business.brazil-processes for a confirmed Brazilian entity. Assume latest AX 2012 R3 updates unless a concrete discrepancy requires build verification. Protect ALL localizations: no alternative or an express user request permits proposing a change, but both require impact explanation and separate explicit confirmation before modifying localized behavior. At the first code request, apply core's documentation-tag opt-in question and reuse the agreed answer/format for the current work.

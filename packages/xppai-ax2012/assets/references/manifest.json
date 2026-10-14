@@ -80,6 +80,13 @@
       "status": "deferred"
     },
     {
+      "id": "business.brazil-processes",
+      "path": "business/brazil-processes.md",
+      "baseline": "2012-R3",
+      "domains": ["brazil", "bra", "brazil-processes", "nfe", "cnab", "import-purchases", "withholding", "remittance-return"],
+      "status": "gated"
+    },
+    {
       "id": "business.regionalization",
       "path": "business/regionalization.md",
       "baseline": "2012-R3",

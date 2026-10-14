@@ -16,6 +16,7 @@ const EXPECTED = new Map([
   ['business.retail', 'gated'],
   ['business.workflow-ssrs', 'deferred'],
   ['business.regionalization', 'gated'],
+  ['business.brazil-processes', 'gated'],
 ]);
 
 function referenceById(manifest, id) {
@@ -78,10 +79,10 @@ test('gated and deferred references state their safe stopping behavior', () => {
   }
 });
 
-test('the initial manifest contains twelve unique reference packs', () => {
+test('the manifest contains thirteen unique reference packs including Brazil', () => {
   const manifest = loadReferenceManifest(PACKAGE_ROOT);
   const ids = manifest.references.map((ref) => ref.id);
 
-  assert.equal(ids.length, 12);
-  assert.equal(new Set(ids).size, 12);
+  assert.equal(ids.length, 13);
+  assert.equal(new Set(ids).size, 13);
 });

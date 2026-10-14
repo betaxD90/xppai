@@ -21,8 +21,10 @@ Supported platform: `platform.model-store`, `platform.xpp-language`, `platform.s
 
 Supported business: `business.financial-dimensions`, `business.inventory-trade`.
 
-Gated business: `business.ledger-posting`, `business.retail`, `business.regionalization`.
+Gated business: `business.ledger-posting`, `business.retail`, `business.regionalization`, `business.brazil-processes`.
 
 Deferred business: `business.workflow-ssrs` (preliminary explanation, architecture inventory, and gap reporting only).
 
 References are routed by the canonical manifest and are not all loaded by default. From a source-tree skill directory it is `../../references/manifest.json`; from an installed or exported skill directory it is `../xppai-ax2012-references/manifest.json`. A missing file, failed gate, or unsupported capability produces an explicit gap instead of fallback guidance.
+
+Brazilian process guidance resolves project/entity country before generic operational instructions, then loads the Brazil pack even without explicit country keywords. The pack contains stored process summaries plus an official topic index for targeted research. Latest R3 updates are assumed; current legal/layout requirements and custom integrations still need verification. Core protects every localization with separate confirmation for exceptions and asks once about documentation tags at the first code request.

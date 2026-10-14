@@ -1,0 +1,346 @@
+[
+  {
+    "id": "xppai-2009@1.0.24",
+    "name": "xppai-2009",
+    "version": "1.0.24",
+    "size": 27684,
+    "unpackedSize": 91362,
+    "shasum": "0ca72b1b2cb106ea44a89d94ce69c35b735fc3da",
+    "integrity": "sha512-QUOwyRRDd4RqnnIgNjw0IBw7nCqzkUYzPQ99UUKXWAzEZlP/lCx0jPFGSmU/Xk8Wy+DMTsOD9c1Lw0RlH+r5vg==",
+    "filename": "xppai-2009-1.0.24.tgz",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 1075,
+        "mode": 420
+      },
+      {
+        "path": "README.md",
+        "size": 4369,
+        "mode": 420
+      },
+      {
+        "path": "assets/agents/xppai-papai/AGENT.md",
+        "size": 3228,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-architect.md",
+        "size": 200,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-babysit.md",
+        "size": 200,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-codefix.md",
+        "size": 173,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-explain.md",
+        "size": 192,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-exportxpo.md",
+        "size": 192,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-help.md",
+        "size": 126,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-papai.md",
+        "size": 195,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-posting.md",
+        "size": 188,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-risk.md",
+        "size": 191,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-stack.md",
+        "size": 203,
+        "mode": 420
+      },
+      {
+        "path": "assets/commands/xppai-support.md",
+        "size": 200,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-architect/SKILL.md",
+        "size": 924,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-babysit/SKILL.md",
+        "size": 1222,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-codefix/SKILL.md",
+        "size": 1049,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-core/SKILL.md",
+        "size": 700,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-domain/SKILL.md",
+        "size": 485,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-explain/SKILL.md",
+        "size": 874,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-exportxpo/SKILL.md",
+        "size": 4988,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-help/SKILL.md",
+        "size": 2538,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-init/SKILL.md",
+        "size": 373,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-intake/SKILL.md",
+        "size": 1025,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-papai/SKILL.md",
+        "size": 2838,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-posting/SKILL.md",
+        "size": 979,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-risk/SKILL.md",
+        "size": 847,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-stack/SKILL.md",
+        "size": 1488,
+        "mode": 420
+      },
+      {
+        "path": "assets/skills/xppai-support/SKILL.md",
+        "size": 3022,
+        "mode": 420
+      },
+      {
+        "path": "bin/xppai.js",
+        "size": 212,
+        "mode": 420
+      },
+      {
+        "path": "docs/ax2009.md",
+        "size": 5016,
+        "mode": 420
+      },
+      {
+        "path": "docs/cli.md",
+        "size": 3159,
+        "mode": 420
+      },
+      {
+        "path": "docs/README.md",
+        "size": 313,
+        "mode": 420
+      },
+      {
+        "path": "docs/scope.md",
+        "size": 522,
+        "mode": 420
+      },
+      {
+        "path": "docs/skills.md",
+        "size": 3265,
+        "mode": 420
+      },
+      {
+        "path": "docs/targets.md",
+        "size": 1302,
+        "mode": 420
+      },
+      {
+        "path": "docs/xpo-cache.md",
+        "size": 1805,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 707,
+        "mode": 420
+      },
+      {
+        "path": "src/assets.js",
+        "size": 536,
+        "mode": 420
+      },
+      {
+        "path": "src/cache/paths.js",
+        "size": 1496,
+        "mode": 420
+      },
+      {
+        "path": "src/cli.js",
+        "size": 1858,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/export.js",
+        "size": 606,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/install.js",
+        "size": 1078,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/list.js",
+        "size": 161,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/path.js",
+        "size": 153,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/cache-copy.js",
+        "size": 2439,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/cache-show.js",
+        "size": 297,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/cache-use.js",
+        "size": 647,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/export-modified.js",
+        "size": 3013,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/grep.js",
+        "size": 2124,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/index.js",
+        "size": 2761,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/list.js",
+        "size": 2058,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/load-stdin.js",
+        "size": 1453,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/load.js",
+        "size": 5184,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/query-store.js",
+        "size": 3283,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/read.js",
+        "size": 2037,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/session-auth.js",
+        "size": 1679,
+        "mode": 420
+      },
+      {
+        "path": "src/commands/xpo/snapshot.js",
+        "size": 1811,
+        "mode": 420
+      },
+      {
+        "path": "src/config/user-config.js",
+        "size": 798,
+        "mode": 420
+      },
+      {
+        "path": "src/fs.js",
+        "size": 1309,
+        "mode": 420
+      },
+      {
+        "path": "src/targets/claude.js",
+        "size": 1386,
+        "mode": 420
+      },
+      {
+        "path": "src/targets/codex.js",
+        "size": 431,
+        "mode": 420
+      },
+      {
+        "path": "src/targets/copilot.js",
+        "size": 430,
+        "mode": 420
+      },
+      {
+        "path": "src/targets/generic.js",
+        "size": 1031,
+        "mode": 420
+      },
+      {
+        "path": "src/targets/index.js",
+        "size": 489,
+        "mode": 420
+      },
+      {
+        "path": "src/targets/qwen.js",
+        "size": 429,
+        "mode": 420
+      }
+    ],
+    "entryCount": 66,
+    "bundled": []
+  }
+]

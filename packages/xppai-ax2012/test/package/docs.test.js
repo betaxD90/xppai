@@ -43,7 +43,7 @@ test('skills documentation lists all public skills and manifest references', () 
   for (const name of PUBLIC_SKILLS) assert.match(skills, new RegExp(`\\b${name}\\b`));
   for (const ref of manifest.references) assert.match(skills, new RegExp(ref.id.replace('.', '\\.')));
   assert.equal(PUBLIC_SKILLS.length, 10);
-  assert.equal(manifest.references.length, 12);
+  assert.equal(manifest.references.length, 13);
 });
 
 test('cache, target, and release docs preserve their safety contracts', () => {
@@ -62,6 +62,6 @@ test('help skill and command expose the public catalog', () => {
 
   assert.match(help, /Microsoft Dynamics AX 2012 R3/);
   assert.match(help, /ten public skills/i);
-  assert.match(help, /twelve reference packs/i);
+  assert.match(help, /thirteen reference packs/i);
   assert.match(command, /xppai-ax2012-help/);
 });

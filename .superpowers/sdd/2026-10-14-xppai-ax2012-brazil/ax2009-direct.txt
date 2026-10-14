@@ -1,0 +1,3 @@
+verifyAssets undefined
+verifyCli undefined
+verifyRootTests undefined
