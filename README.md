@@ -26,15 +26,15 @@ Choose the package for the system you are actually using. A similar X++ name doe
 
 ## Install from npm
 
-Node.js 18 or newer is required. Install the guidance for your version in Codex with one command:
+Node.js 18 or newer is required. Install the guidance for your version in Codex or Claude Code with one command:
 
-| System | Command |
-| --- | --- |
-| AX 2009 | `npx --yes xppai-2009@latest install --target codex` |
-| AX 2012 R3 | `npx --yes xppai-ax2012@latest install --target codex` |
-| D365FO | `npx --yes xppai-365@latest install --target codex` |
+| System | Codex | Claude Code |
+| --- | --- | --- |
+| AX 2009 | `npx --yes xppai-2009@latest install --target codex` | `npx --yes xppai-2009@latest install --target claude` |
+| AX 2012 R3 | `npx --yes xppai-ax2012@latest install --target codex` | `npx --yes xppai-ax2012@latest install --target claude` |
+| D365FO | `npx --yes xppai-365@latest install --target codex` | `npx --yes xppai-365@latest install --target claude` |
 
-The first run downloads the package from npm. Each command copies that version's skills into Codex; repeat it to install a newer published version. The AX 2009 npm package is named `xppai-2009`; the repository and CLI remain `xppai`.
+The first run downloads the package from npm. Each command copies that version's skills into the selected assistant; repeat it to install a newer published version. The AX 2009 npm package is named `xppai-2009`; the repository and CLI remain `xppai`. Claude Code receives skills under `~/.claude/skills` and slash commands under `~/.claude/commands`.
 
 ## Install from this repository
 
@@ -45,13 +45,13 @@ git clone https://github.com/betaxD90/xppai.git
 cd xppai
 ```
 
-| System | Install skills for Codex |
+| System | Install skills for Claude Code |
 | --- | --- |
-| AX 2009 | `node .\bin\xppai.js install --target codex` |
-| AX 2012 R3 | `node .\packages\xppai-ax2012\bin\xppai-ax2012.js install --target codex` |
-| D365FO | `node .\packages\xppai-365\bin\xppai-365.js install --target codex` |
+| AX 2009 | `node .\bin\xppai.js install --target claude` |
+| AX 2012 R3 | `node .\packages\xppai-ax2012\bin\xppai-ax2012.js install --target claude` |
+| D365FO | `node .\packages\xppai-365\bin\xppai-365.js install --target claude` |
 
-The package guides explain other assistant targets, global installation, export, and package-specific CLI commands. After installing, give your assistant the relevant evidence and describe the result you want. Start with that version's Papai when the request spans explanation, design, risk, and implementation.
+Replace `claude` with `codex` for Codex. For GitHub Copilot, use `--target copilot` from the project that should receive `.github/skills`. The package guides explain global installation, export, and package-specific CLI commands. After installing, give your assistant the relevant evidence and describe the result you want. Start with that version's Papai when the request spans explanation, design, risk, and implementation.
 
 ## About
 
